@@ -4,11 +4,11 @@ ClassResources is a class-aware resource tracker for World of Warcraft: Forever.
 
 ## Current stable release
 
-**Version:** 0.5.0  
+**Version:** 0.5.1  
 **Client interface:** 16001
 
-- [Download ClassResourcesForever v0.5.0](https://github.com/uncle-bone/ClassResources/releases/download/v0.5.0/ClassResourcesForever.zip)
-- [Release notes](https://github.com/uncle-bone/ClassResources/releases/tag/v0.5.0)
+- [Download ClassResourcesForever v0.5.1](https://github.com/uncle-bone/ClassResources/releases/download/v0.5.1/ClassResourcesForever.zip)
+- [Release notes](https://github.com/uncle-bone/ClassResources/releases/tag/v0.5.1)
 
 The release ZIP contains the complete installable addon folder, source, documentation, and attribution records.
 
